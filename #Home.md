@@ -1,2 +1,0 @@
-
-## Práctica de Software Colaborativo
