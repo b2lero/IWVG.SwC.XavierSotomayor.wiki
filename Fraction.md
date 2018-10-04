@@ -1,0 +1,1 @@
+* Incluir método isPropria
