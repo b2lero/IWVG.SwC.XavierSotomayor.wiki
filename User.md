@@ -17,5 +17,5 @@ public User(int number, String name, String familyName) {
 * `getName()` : devuelve el nombre de el usuario.
 * `getFamilyName ()` : devuelve el apellido de el usuario.
 
-## Ampliaciones 🚧 
+## 🚧 Ampliaciones 🚧 
 * Hacer un método `getCode()` que me devuelva el numero, la primera del nombre y la primera letra del apellido concatenados. Por ejemplo: el usuario `Carlos Montoya` con identificador `1` me devuelve `1CM`.
