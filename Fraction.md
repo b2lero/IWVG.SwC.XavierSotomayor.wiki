@@ -14,7 +14,7 @@ public Fraction() {
 }
 ```
 
-## Métodos 
+### Métodos 
 
 ## 🚧 Ampliaciones 🚧 
 
