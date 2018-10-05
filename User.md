@@ -10,7 +10,7 @@ public User(int number, String name, String familyName) {
 }
 ``` 
 
-Los diferentes métodos que contiene la clase:
+### Los diferentes métodos que contiene la clase:
 * `fullName()` : devuelve el nombre completo del usuario, concatenación de `name` + `familyName`.
 * `initials()` : devuelve la primera letra de la valor `name` seguido de un `.`
 * `getNumber()` : devuelve el `number` identificador asignado a un usuario.
