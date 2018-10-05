@@ -3,6 +3,9 @@
 Clase que gestiona coordenadas. Un punto tiene dos valores de tipo int `x`,`y`.
 El constructor puede recibir dos valores que cada uno los asigna a cada punto.
  ```java
+private int x;
+private int y;
+
 public Point(int x, int y) {
     this.x = x;
     this.y = y;
@@ -23,4 +26,11 @@ public Point() {
 ```
 
 ### Métodos
+
+* `getX()` : devuelve el valor de `x`.
+* `getY()` : devuelve el valor de `y`.
+
+## 🚧 Ampliaciones 🚧 
+
+* Incluir el método `modifyCoordinate()` que modifica la coordenada de un punto.
 
