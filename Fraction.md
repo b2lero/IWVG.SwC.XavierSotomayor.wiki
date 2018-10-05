@@ -16,6 +16,12 @@ public Fraction() {
 
 ### Métodos 
 
+* `decimal()`:  devuelve el resultado de la fracción haciendo la division de entre el `numerator` y el `denominator`.
+* `getNumerator()` : devuelve el `numerator` de la fracción.
+* `getDenominator()` : devuelve el `denominator` de la fracción.
+
+***
+
 ## 🚧 Ampliaciones 🚧 
 
 
